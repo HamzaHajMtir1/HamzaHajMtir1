@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # 👋 Hi, I'm Hamza HAJ MTIR
@@ -20,7 +21,7 @@
 
 ## 🧑‍💻 About Me
 
-<img align="right" src="https://www.hamzahajmtir.tn/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flogo.84f89ad9.png&w=384&q=75" width="200" alt="Hamza Haj Mtir Logo"/>
+<img align="right" src="https://www.hamzahajmtir.tn/_next/static/media/logo.84f89ad9.png" width="200" alt="Hamza Haj Mtir Logo"/>
 
 - ☁️ Focusing on **DevOps, Cloud Engineering & Infrastructure Automation**
 - 🔭 Currently working on **Web, Cloud & DevOps projects**
@@ -119,25 +120,26 @@
 ## 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://www.facebook.com/profile.php?id=100009080517074" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="hamza.haj.mtir" height="30" />
+  <a href="https://www.facebook.com/profile.php?id=100009080517074" target="_blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="hamza.haj.mtir" height="30"/>
   </a>&nbsp;
   
-  <a href="https://www.instagram.com/hamza.haj.mtir/?next=%2F" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="hamza.haj.mtir" height="30" />
+  <a href="https://www.instagram.com/hamza.haj.mtir/?next=%2F" target="_blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="hamza.haj.mtir" height="30"/>
   </a>&nbsp;
   
-  <a href="https://www.linkedin.com/in/hamza-haj-mtir/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Hamza Haj Mtir" height="30" />
+  <a href="https://www.linkedin.com/in/hamza-haj-mtir/" target="_blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Hamza Haj Mtir" height="30"/>
   </a>&nbsp;
   
-  <a href="https://wa.me/21624222310" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/whatsapp.svg" alt="WhatsApp" height="30" />
+  <a href="https://wa.me/21624222310" target="_blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/whatsapp.svg" alt="WhatsApp" height="30"/>
   </a>&nbsp;
 
-  <a href="https://www.hamzahajmtir.tn" target="blank">
-    <img align="center" src="https://www.hamzahajmtir.tn/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flogo.84f89ad9.png&w=384&q=75" alt="Portfolio" height="35" />
+  <a href="https://www.hamzahajmtir.tn" target="_blank">
+    <img align="center" src="https://www.hamzahajmtir.tn/_next/static/media/logo.84f89ad9.png" alt="Portfolio" height="35"/>
   </a>
+</p>
 
 ---
 
@@ -147,7 +149,7 @@
 
 <img
   width="48%"
-  src="https://github-readme-stats-sigma-five.vercel.app/api?username=HamzaHajMtir1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"
+  src="https://github-readme-stats.vercel.app/api?username=HamzaHajMtir1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"
   alt="Hamza Haj Mtir GitHub Stats"
 />
 
@@ -167,7 +169,7 @@
 
 <img
   width="100%"
-  src="https://github-readme-activity-graph.vercel.app/graph?username=HamzaHajMtir1&theme=tokyo-night&hide_border=true&area=true&radius=8"
+  src="https://ghchart.rshah.org/58A6FF/HamzaHajMtir1"
   alt="Hamza Haj Mtir Contribution Graph"
 />
 
@@ -186,7 +188,5 @@
 <p>
   ⭐ <strong>Always learning. Always building. Always improving.</strong>
 </p>
-
-</div>
 
 </div>
