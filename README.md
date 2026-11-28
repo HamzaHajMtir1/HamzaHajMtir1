@@ -163,18 +163,6 @@
 
 ---
 
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=HamzaHajMtir1&bg_color=0d1117&color=58A6FF&line=58A6FF&point=58A6FF&area=false&hide_border=true&custom_title=My%20GitHub%20Activity)](https://github.com/HamzaHajMtir1)
-
-</div>
-
-
----
-
 <div align="center">
 
 <h3>⚡ FROM CODE TO CLOUD ☁️</h3>
