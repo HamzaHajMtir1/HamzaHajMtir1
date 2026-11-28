@@ -163,17 +163,15 @@
 
 ---
 
+
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img
-  width="100%"
-  src="https://ghchart.rshah.org/58A6FF/HamzaHajMtir1"
-  alt="Hamza Haj Mtir Contribution Graph"
-/>
+[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=HamzaHajMtir1&bg_color=0d1117&color=58A6FF&line=58A6FF&point=58A6FF&area=false&hide_border=true&custom_title=My%20GitHub%20Activity)](https://github.com/HamzaHajMtir1)
 
 </div>
+
 
 ---
 
