@@ -21,7 +21,12 @@
 
 ## 🧑‍💻 About Me
 
-<img align="right" src="https://www.hamzahajmtir.tn/_next/static/media/logo.84f89ad9.png" width="200" alt="Hamza Haj Mtir Logo"/>
+<img
+  align="right"
+  src="https://raw.githubusercontent.com/HamzaHajMtir1/HamzaHajMtir1/main/logo.png"
+  width="170"
+  alt="Hamza Haj Mtir Logo"
+/>
 
 - ☁️ Focusing on **DevOps, Cloud Engineering & Infrastructure Automation**
 - 🔭 Currently working on **Web, Cloud & DevOps projects**
